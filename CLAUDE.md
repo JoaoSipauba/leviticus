@@ -451,7 +451,7 @@ Mensagens de commit importam: use prefixos convencionais (`feat:`, `fix:`, etc.)
 
 Casos raros (publicar mesmo sem commits relevantes, ou reverter pra versão específica):
 
-[Actions → Release Bump → Run workflow](https://github.com/JoaoSipauba/leviticus/actions/workflows/release-bump.yml) → escolhe bump (`patch`/`minor`/`major`) e dispara. Pula a inferência por conventional commits.
+[Actions → Release Bump → Run workflow](https://github.com/joaosipauz/leviticus/actions/workflows/release-bump.yml) → escolhe bump (`patch`/`minor`/`major`) e dispara. Pula a inferência por conventional commits.
 
 ### Fluxo de release (fallback — local)
 

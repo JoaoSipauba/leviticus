@@ -330,7 +330,7 @@ jobs:
           curl -sSfL -o "$EXE"   "${BASE_URL}/${EXE}"
 
           cat > release-notes.md <<EOF
-          Veja [CHANGELOG.md](https://github.com/JoaoSipauba/leviticus/blob/main/CHANGELOG.md) para detalhes.
+          Veja [CHANGELOG.md](https://github.com/${GITHUB_REPOSITORY}/blob/main/CHANGELOG.md) para detalhes.
 
           ## Downloads
 

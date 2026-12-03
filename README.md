@@ -3,7 +3,7 @@
 **Player desktop offline-first pra equipes de louvor.** Organize o repertório dos ministérios, monte o setlist do culto e toque no domingo — mesmo sem internet na igreja.
 
 🌐 **Site:** [leviticus.app.br](https://leviticus.app.br)
-📦 **Downloads:** [Releases](https://github.com/JoaoSipauba/leviticus/releases/latest) (`.dmg` pra macOS, `.exe` pra Windows)
+📦 **Downloads:** [Releases](https://github.com/joaosipauz/leviticus/releases/latest) (`.dmg` pra macOS, `.exe` pra Windows)
 
 ## O que é
 
@@ -73,7 +73,7 @@ cd apps/desktop && pnpm tauri build    # build de produção
 
 ## Status
 
-Em **fase beta (0.x)**. Releases semanais via [GitHub Releases](https://github.com/JoaoSipauba/leviticus/releases). Auto-updater entrega novas versões silenciosamente quando o usuário não está tocando.
+Em **fase beta (0.x)**. Releases semanais via [GitHub Releases](https://github.com/joaosipauz/leviticus/releases). Auto-updater entrega novas versões silenciosamente quando o usuário não está tocando.
 
 ## Contribuindo
 

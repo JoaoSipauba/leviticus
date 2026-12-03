@@ -7,7 +7,7 @@ type Props = { release: ReleaseInfo | null }
 
 // Rota de fuga quando o feed/asset está indisponível — leva pra aba Releases
 // do GitHub, que tem histórico completo e nunca expõe link quebrado.
-const GH_RELEASES_URL = 'https://github.com/JoaoSipauba/leviticus/releases/latest'
+const GH_RELEASES_URL = 'https://github.com/joaosipauz/leviticus/releases/latest'
 
 export default function Download({ release }: Props) {
   return (
